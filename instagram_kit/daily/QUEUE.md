@@ -379,3 +379,381 @@ General guidance, not legal or immigration advice.
 
 #werkstudent #praktikum #jobsingermany #studyingermany #studiport
 ```
+
+## 2027-01-04: day22.mp4: Book your visa appointment early
+
+```
+Book your visa appointment early
+
+1. Slots can be scarce
+2. Admission letter first
+3. Check the official site
+
+That's the overview. The exact steps depend on your degree, scores and budget.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
+Follow @studiport_13 for a new Germany tip every day.
+
+General guidance, not legal or immigration advice.
+
+#germanstudentvisa #studyingermany #mastersingermany #indianstudents #studiport
+```
+
+## 2027-01-05: day23.mp4: Choosing your city in Germany
+
+```
+Choosing your city in Germany
+
+1. Rent differs a lot
+2. Jobs near your field
+3. Size of the Indian community
+
+That's the overview. The exact steps depend on your degree, scores and budget.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
+Follow @studiport_13 for a new Germany tip every day.
+
+General guidance, not legal or immigration advice.
+
+#studyingermany #lifeingermany #indianstudentsingermany #studiport
+```
+
+## 2027-01-06: day24.mp4: Opening a bank account in Germany
+
+```
+Opening a bank account in Germany
+
+1. Often needs your Anmeldung
+2. Online banks are popular
+3. Your blocked account pays into it
+
+That's the overview. The exact steps depend on your degree, scores and budget.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
+Follow @studiport_13 for a new Germany tip every day.
+
+General guidance, not legal or immigration advice.
+
+#lifeingermany #bankingermany #indianstudentsingermany #studiport
+```
+
+## 2027-01-07: day25.mp4: Learning German: the realistic path
+
+```
+Learning German: the realistic path
+
+1. A1 before you fly
+2. A2–B1 in year one
+3. B2 opens more jobs
+
+That's the overview. The exact steps depend on your degree, scores and budget.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
+Follow @studiport_13 for a new Germany tip every day.
+
+General guidance, not legal or immigration advice.
+
+#learngerman #deutschlernen #studyingermany #indianstudents #studiport
+```
+
+## 2027-01-08: day26.mp4: German work culture
+
+```
+German work culture
+
+1. Punctuality is respect
+2. Direct feedback
+3. Feierabend is real
+
+That's the overview. The exact steps depend on your degree, scores and budget.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
+Follow @studiport_13 for a new Germany tip every day.
+
+General guidance, not legal or immigration advice.
+
+#workingermany #germanculture #jobsingermany #indiansingermany #studiport
+```
+
+## 2027-01-09: day27.mp4: Your tax ID comes by post
+
+```
+Your tax ID comes by post
+
+1. Sent after Anmeldung
+2. Employers need it
+3. Keep it forever
+
+That's the overview. The exact steps depend on your degree, scores and budget.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
+Follow @studiport_13 for a new Germany tip every day.
+
+General guidance, not legal or immigration advice.
+
+#lifeingermany #steuerid #studentjobs #indianstudentsingermany #studiport
+```
+
+## 2027-01-10: day28.mp4: The radio licence fee letter
+
+```
+The radio licence fee letter
+
+1. Per flat, not per person
+2. It's an official fee
+3. Don't ignore the letter
+
+That's the overview. The exact steps depend on your degree, scores and budget.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
+Follow @studiport_13 for a new Germany tip every day.
+
+General guidance, not legal or immigration advice.
+
+#rundfunkbeitrag #lifeingermany #studentlife #indianstudentsingermany #studiport
+```
+
+## 2027-01-11: day29.mp4: Sundays in Germany
+
+```
+Sundays in Germany
+
+1. Most shops are closed
+2. Stations and petrol shops open
+3. Quiet time is a thing
+
+That's the overview. The exact steps depend on your degree, scores and budget.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
+Follow @studiport_13 for a new Germany tip every day.
+
+General guidance, not legal or immigration advice.
+
+#lifeingermany #germanculture #studentlifegermany #studiport
+```
+
+## 2027-01-12: day30.mp4: Pfand: money in your bottles
+
+```
+Pfand: money in your bottles
+
+1. You pay a deposit
+2. Return at any supermarket
+3. Students save a lot
+
+That's the overview. The exact steps depend on your degree, scores and budget.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
+Follow @studiport_13 for a new Germany tip every day.
+
+General guidance, not legal or immigration advice.
+
+#pfand #lifeingermany #studentlifegermany #indianstudentsingermany #studiport
+```
+
+## 2027-01-13: day31.mp4: Exams at German universities
+
+```
+Exams at German universities
+
+1. You register separately
+2. Attempts are limited
+3. Self-study is expected
+
+That's the overview. The exact steps depend on your degree, scores and budget.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
+Follow @studiport_13 for a new Germany tip every day.
+
+General guidance, not legal or immigration advice.
+
+#mastersingermany #studyingermany #examlife #indianstudentsingermany #studiport
+```
+
+## 2027-01-14: day32.mp4: Why applications get rejected
+
+```
+Why applications get rejected
+
+1. Background mismatch
+2. Missing documents
+3. Missed deadlines
+
+That's the overview. The exact steps depend on your degree, scores and budget.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
+Follow @studiport_13 for a new Germany tip every day.
+
+General guidance, not legal or immigration advice.
+
+#mastersingermany #studyingermany #admission #indianstudents #studiport
+```
+
+## 2027-01-15: day33.mp4: How many universities to apply to
+
+```
+How many universities to apply to
+
+1. Ambitious picks
+2. Good matches
+3. Safe options
+
+That's the overview. The exact steps depend on your degree, scores and budget.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
+Follow @studiport_13 for a new Germany tip every day.
+
+General guidance, not legal or immigration advice.
+
+#mastersingermany #studyingermany #universityshortlist #indianstudents #studiport
+```
+
+## 2027-01-16: day34.mp4: Master's thesis in industry
+
+```
+Master's thesis in industry
+
+1. Many engineers do it
+2. Apply months ahead
+3. Can lead to a job offer
+
+That's the overview. The exact steps depend on your degree, scores and budget.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
+Follow @studiport_13 for a new Germany tip every day.
+
+General guidance, not legal or immigration advice.
+
+#masterthesis #jobsingermany #engineeringjobs #mastersingermany #studiport
+```
+
+## 2027-01-17: day35.mp4: LinkedIn in Germany
+
+```
+LinkedIn in Germany
+
+1. English profile works
+2. Connect with alumni
+3. Show projects, not adjectives
+
+That's the overview. The exact steps depend on your degree, scores and budget.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
+Follow @studiport_13 for a new Germany tip every day.
+
+General guidance, not legal or immigration advice.
+
+#linkedin #jobsingermany #careeradvice #indiansingermany #studiport
+```
+
+## 2027-01-18: day36.mp4: Your first German winter
+
+```
+Your first German winter
+
+1. Dark by late afternoon
+2. Vitamin D matters
+3. Stay social
+
+That's the overview. The exact steps depend on your degree, scores and budget.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
+Follow @studiport_13 for a new Germany tip every day.
+
+General guidance, not legal or immigration advice.
+
+#winteringermany #lifeingermany #studentlife #indianstudentsingermany #studiport
+```
+
+## 2027-01-19: day37.mp4: Indian groceries in Germany
+
+```
+Indian groceries in Germany
+
+1. Asian and Indian stores
+2. Online shops deliver
+3. Don't overpack food
+
+That's the overview. The exact steps depend on your degree, scores and budget.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
+Follow @studiport_13 for a new Germany tip every day.
+
+General guidance, not legal or immigration advice.
+
+#indianfood #lifeingermany #indianstudentsingermany #studiport
+```
+
+## 2027-01-20: day38.mp4: Public transport in Germany
+
+```
+Public transport in Germany
+
+1. Semester ticket often included
+2. Nationwide monthly ticket
+3. Bikes are everywhere
+
+That's the overview. The exact steps depend on your degree, scores and budget.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
+Follow @studiport_13 for a new Germany tip every day.
+
+General guidance, not legal or immigration advice.
+
+#deutschlandticket #lifeingermany #studentlife #indianstudentsingermany #studiport
+```
+
+## 2027-01-21: day39.mp4: Mini-jobs explained
+
+```
+Mini-jobs explained
+
+1. A monthly earnings cap
+2. Easy to start
+3. Student work limits still apply
+
+That's the overview. The exact steps depend on your degree, scores and budget.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
+Follow @studiport_13 for a new Germany tip every day.
+
+General guidance, not legal or immigration advice.
+
+#minijob #studentjobs #workingermany #indianstudentsingermany #studiport
+```
+
+## 2027-01-22: day40.mp4: Applying for jobs in Germany
+
+```
+Applying for jobs in Germany
+
+1. Tailored CV for each job
+2. Cover letter still matters
+3. Expect a slow process
+
+That's the overview. The exact steps depend on your degree, scores and budget.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
+Follow @studiport_13 for a new Germany tip every day.
+
+General guidance, not legal or immigration advice.
+
+#jobsingermany #germancv #careeradvice #indiansingermany #studiport
+```
+
+## 2027-01-23: day41.mp4: The EU Blue Card
+
+```
+The EU Blue Card
+
+1. For qualified jobs
+2. Salary threshold applies
+3. Official sources only
+
+That's the overview. The exact steps depend on your degree, scores and budget.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
+Follow @studiport_13 for a new Germany tip every day.
+
+General guidance, not legal or immigration advice.
+
+#eubluecard #workingermany #jobsingermany #indiansingermany #studiport
+```
+
+## 2027-01-24: day42.mp4: Homesickness is normal
+
+```
+Homesickness is normal
+
+1. Months 2–4 are hardest
+2. Build a routine
+3. Call home, then go out
+
+That's the overview. The exact steps depend on your degree, scores and budget.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
+Follow @studiport_13 for a new Germany tip every day.
+
+General guidance, not legal or immigration advice.
+
+#studyabroad #mentalhealth #lifeingermany #indianstudentsingermany #studiport
+```
