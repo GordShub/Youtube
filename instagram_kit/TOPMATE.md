@@ -2,7 +2,7 @@
 
 Sign up at topmate.io, then paste these fields. Profile picture: `profile_picture.png`. Cover/banner: `facebook_cover.png`.
 
-**Username:** studiport → topmate.io/studiport
+**Live:** https://topmate.io/shubham_gorde
 
 **Display name:** Studiport
 
@@ -61,4 +61,4 @@ You submit your own applications; I review and guide. Not legal advice; visa dec
 - **Payout:** Topmate pays into your bank account. This is business income and taxable in Germany. Register with the Finanzamt **before the first paid booking**.
 - **Before going live:** check the side-job (Nebentätigkeit) clause in your Anker Tec contract.
 
-After it's live, put `topmate.io/studiport` as the link in your Instagram bio and on the Facebook Page button.
+After it's live, put `https://topmate.io/shubham_gorde` as the link in your Instagram bio and on the Facebook Page button.

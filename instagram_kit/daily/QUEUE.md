@@ -12,7 +12,7 @@ Why Germany for an engineering Master's?
 3. You can stay to find work
 
 That's the overview. The exact steps depend on your degree, scores and budget.
-📩 DM "GERMANY" and tell me your profile.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
 Follow @studiport_13 for a new Germany tip every day.
 
 General guidance, not legal or immigration advice.
@@ -30,7 +30,7 @@ The semester contribution, explained
 3. Often includes transport
 
 That's the overview. The exact steps depend on your degree, scores and budget.
-📩 DM "GERMANY" and tell me your profile.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
 Follow @studiport_13 for a new Germany tip every day.
 
 General guidance, not legal or immigration advice.
@@ -48,7 +48,7 @@ H. Hochschule (University of Applied Sciences)
 !. Both give a real Master's
 
 That's the overview. The exact steps depend on your degree, scores and budget.
-📩 DM "GERMANY" and tell me your profile.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
 Follow @studiport_13 for a new Germany tip every day.
 
 General guidance, not legal or immigration advice.
@@ -66,7 +66,7 @@ What is TU9?
 +. Not your only option
 
 That's the overview. The exact steps depend on your degree, scores and budget.
-📩 DM "GERMANY" and tell me your profile.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
 Follow @studiport_13 for a new Germany tip every day.
 
 General guidance, not legal or immigration advice.
@@ -84,7 +84,7 @@ How German grades work
 3. Check the minimum
 
 That's the overview. The exact steps depend on your degree, scores and budget.
-📩 DM "GERMANY" and tell me your profile.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
 Follow @studiport_13 for a new Germany tip every day.
 
 General guidance, not legal or immigration advice.
@@ -102,7 +102,7 @@ Do you need German for an English Master's?
 3. Aim for A2–B1
 
 That's the overview. The exact steps depend on your degree, scores and budget.
-📩 DM "GERMANY" and tell me your profile.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
 Follow @studiport_13 for a new Germany tip every day.
 
 General guidance, not legal or immigration advice.
@@ -120,7 +120,7 @@ IELTS or TOEFL for Germany?
 3. Book early
 
 That's the overview. The exact steps depend on your degree, scores and budget.
-📩 DM "GERMANY" and tell me your profile.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
 Follow @studiport_13 for a new Germany tip every day.
 
 General guidance, not legal or immigration advice.
@@ -138,7 +138,7 @@ Do German universities need the GRE?
 3. Read the requirements
 
 That's the overview. The exact steps depend on your degree, scores and budget.
-📩 DM "GERMANY" and tell me your profile.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
 Follow @studiport_13 for a new Germany tip every day.
 
 General guidance, not legal or immigration advice.
@@ -156,7 +156,7 @@ How to read a programme page
 3. Deadline and portal
 
 That's the overview. The exact steps depend on your degree, scores and budget.
-📩 DM "GERMANY" and tell me your profile.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
 Follow @studiport_13 for a new Germany tip every day.
 
 General guidance, not legal or immigration advice.
@@ -174,7 +174,7 @@ What are ECTS credits?
 3. Your bachelor's gets compared
 
 That's the overview. The exact steps depend on your degree, scores and budget.
-📩 DM "GERMANY" and tell me your profile.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
 Follow @studiport_13 for a new Germany tip every day.
 
 General guidance, not legal or immigration advice.
@@ -192,7 +192,7 @@ Letters of recommendation
 3. Specific beats generic
 
 That's the overview. The exact steps depend on your degree, scores and budget.
-📩 DM "GERMANY" and tell me your profile.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
 Follow @studiport_13 for a new Germany tip every day.
 
 General guidance, not legal or immigration advice.
@@ -210,7 +210,7 @@ Student housing in Germany
 3. Start before your visa
 
 That's the overview. The exact steps depend on your degree, scores and budget.
-📩 DM "GERMANY" and tell me your profile.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
 Follow @studiport_13 for a new Germany tip every day.
 
 General guidance, not legal or immigration advice.
@@ -228,7 +228,7 @@ Housing scams: how to spot them
 !. Owner 'abroad', keys by post
 
 That's the overview. The exact steps depend on your degree, scores and budget.
-📩 DM "GERMANY" and tell me your profile.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
 Follow @studiport_13 for a new Germany tip every day.
 
 General guidance, not legal or immigration advice.
@@ -246,7 +246,7 @@ Health insurance as a student
 3. Sort it before you arrive
 
 That's the overview. The exact steps depend on your degree, scores and budget.
-📩 DM "GERMANY" and tell me your profile.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
 Follow @studiport_13 for a new Germany tip every day.
 
 General guidance, not legal or immigration advice.
@@ -264,7 +264,7 @@ Working as a student in Germany
 3. Rules change
 
 That's the overview. The exact steps depend on your degree, scores and budget.
-📩 DM "GERMANY" and tell me your profile.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
 Follow @studiport_13 for a new Germany tip every day.
 
 General guidance, not legal or immigration advice.
@@ -282,7 +282,7 @@ What is a HiWi job?
 3. Great for your CV
 
 That's the overview. The exact steps depend on your degree, scores and budget.
-📩 DM "GERMANY" and tell me your profile.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
 Follow @studiport_13 for a new Germany tip every day.
 
 General guidance, not legal or immigration advice.
@@ -300,7 +300,7 @@ After your Master's: staying to work
 3. Check current rules
 
 That's the overview. The exact steps depend on your degree, scores and budget.
-📩 DM "GERMANY" and tell me your profile.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
 Follow @studiport_13 for a new Germany tip every day.
 
 General guidance, not legal or immigration advice.
@@ -318,7 +318,7 @@ Monthly costs as a student
 3. The blocked account helps
 
 That's the overview. The exact steps depend on your degree, scores and budget.
-📩 DM "GERMANY" and tell me your profile.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
 Follow @studiport_13 for a new Germany tip every day.
 
 General guidance, not legal or immigration advice.
@@ -336,7 +336,7 @@ Packing for Germany from India
 3. Buy the winter jacket here
 
 That's the overview. The exact steps depend on your degree, scores and budget.
-📩 DM "GERMANY" and tell me your profile.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
 Follow @studiport_13 for a new Germany tip every day.
 
 General guidance, not legal or immigration advice.
@@ -354,7 +354,7 @@ Anmeldung: register within 2 weeks
 3. Book the appointment early
 
 That's the overview. The exact steps depend on your degree, scores and budget.
-📩 DM "GERMANY" and tell me your profile.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
 Follow @studiport_13 for a new Germany tip every day.
 
 General guidance, not legal or immigration advice.
@@ -372,7 +372,7 @@ I. Internship (Praktikum)
 !. Both boost your job search
 
 That's the overview. The exact steps depend on your degree, scores and budget.
-📩 DM "GERMANY" and tell me your profile.
+📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
 Follow @studiport_13 for a new Germany tip every day.
 
 General guidance, not legal or immigration advice.
