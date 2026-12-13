@@ -17,7 +17,7 @@ End-to-end Master's guidance
 Shortlist · APS · uni-assist · visa docs · arrival
 Book a call ↓
 ```
-**Link:** your Topmate page (topmate.io/studiport) once it's live.
+**Link:** https://topmate.io/shubham_gorde
 
 ---
 
