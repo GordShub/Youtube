@@ -173,8 +173,8 @@ const reels = [
 const BANK = require('./daily_bank.json');
 BANK.forEach((b, i) => reels.push({ name: 'daily/day' + String(i + 1).padStart(2, '0'), scenes: [
   [{ t: 'cover', d: { h: b.t, sub: b.s } }, 2.6],
-  ...b.p.map(x => [{ t: 'point', d: { n: x[0], h: x[1], b: x[2] } }, 2.8]),
-  END(b.e),
+  ...b.p.map(x => [{ t: 'point', d: { n: x[0], h: x[1], b: '' } }, 2.2]),
+  [{ t: 'cover', d: { bg: 'k', h: 'The exact steps depend on <span style="color:#FF8A6B">your profile.</span>', sub: 'DM “GERMANY” to @studiport_13' } }, 3.0],
 ]}));
 (async () => {
   const b = await chromium.launch();
