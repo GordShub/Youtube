@@ -7,7 +7,7 @@ The Reels have no sound: add a calm trending track inside Instagram before posti
 
 ## Profile
 
-**Username:** studiport (fallbacks: studiport.de, studiport_germany)
+**Username:** studiport_13
 **Name:** Studiport | Master's in Germany
 **Picture:** profile_picture.png (blue, "s.")
 **Bio:**
