@@ -134,3 +134,79 @@ DM me or tap the link in bio.
 - [ ] The Impressum (a legal notice with your name and address) must be reachable from the profile once you advertise a paid service. Post 6 counts as advertising.
 - [ ] Check the side-job (Nebentätigkeit) clause in your Anker Tec contract before taking money.
 - [ ] Your own rule: posts 1–5 are fine any time. Hold post 6 until you are ready to take paid calls.
+
+---
+
+# January Reels (scheduled Mon/Wed/Fri)
+
+## Jan Reel 1: APS (jan1_aps.mp4)
+```
+What is the APS, and why do Indian applicants need it first?
+
+It's a check of your Indian degree certificates, required for the German student visa, and many universities ask for it too. It takes weeks, so start it before you finalise your university list.
+
+Save this and share it with a friend who's applying 👇
+
+#apscertificate #mastersingermany #studyingermany #indianstudentsingermany #studiport
+```
+
+## Jan Reel 2: uni-assist or direct? (jan2_uniassist.mp4)
+```
+uni-assist or direct application? It depends on the university.
+
+Some German universities want your application through uni-assist, others through their own portal. The "How to apply" section of each programme page tells you which. Check every single one.
+
+#uniassist #mastersingermany #studyingermany #indianstudents #studiport
+```
+
+## Jan Reel 3: Blocked account (jan3_blocked.mp4)
+```
+The blocked account (Sperrkonto), explained simply.
+
+You deposit a year of living costs before your visa, and after you arrive it pays out a fixed amount each month. The required amount is set by the government and changes, so always check the current figure on official sites.
+
+Questions? Ask in the comments 👇
+
+#blockedaccount #sperrkonto #germanstudentvisa #studyingermany #studiport
+```
+
+## Jan Reel 4: Winter or summer intake (jan4_intakes.mp4)
+```
+Winter or summer intake?
+
+Most Master's programmes in Germany start in the winter semester (October). Fewer start in summer (April). Deadlines differ by university, so check each programme.
+
+APS, IELTS and documents take months. Plan about a year ahead.
+
+Which intake are you aiming for? 👇
+
+#mastersingermany #studyingermany #wintersemester #indianstudentsingermany #studiport
+```
+
+## Jan Reel 5: Motivation letter in 4 parts (jan5_letter.mp4)
+```
+A motivation letter for a German Master's, in 4 parts:
+
+1. Why this programme
+2. Why you fit
+3. Your goal
+4. Keep it to one page
+
+No copy-paste between universities. Want yours reviewed? Link in bio.
+
+#motivationletter #mastersingermany #studyingermany #sop #studiport
+```
+
+## Jan Reel 6: First week in Germany (jan6_firstweek.mp4)
+```
+Your first week in Germany, in this order:
+
+✔ Anmeldung (book the Bürgeramt appointment early)
+✔ German SIM card
+✔ Bank account
+✔ University enrolment
+
+Save it for the day you land ✈️
+
+#lifeingermany #anmeldung #indianstudentsingermany #studyingermany #studiport
+```
