@@ -176,6 +176,11 @@ BANK.forEach((b, i) => reels.push({ name: 'daily/day' + String(i + 1).padStart(2
   ...b.p.map(x => [{ t: 'point', d: { n: x[0], h: x[1], b: '' } }, 2.2]),
   [{ t: 'cover', d: { bg: 'k', h: 'The exact steps depend on <span style="color:#FF8A6B">your profile.</span>', sub: 'DM “GERMANY” to @studiport_13' } }, 3.0],
 ]}));
+BANK.forEach((b, i) => posts.push({ name: 'carousel/c' + String(i + 1).padStart(2, '0'), slides: [
+  ['cover', { h: b.t, sub: b.s + ' · swipe →' }],
+  ...b.p.map(x => ['point', { n: x[0], h: x[1], b: '' }]),
+  ['cover', { bg: 'k', h: 'Save this. <span style="color:#FF8A6B">Share it with a friend.</span>', sub: 'Your exact steps depend on your profile. DM “GERMANY” to @studiport_13' }],
+]}));
 (async () => {
   const b = await chromium.launch();
   const shot = async (html, w, h, file) => {
