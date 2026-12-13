@@ -1,4 +1,4 @@
-# Your Germany Senior: Instagram launch kit
+# Studiport: Instagram launch kit
 
 Post in this order, one every 1–2 days. Upload the images of a carousel in the numbered order (_1, _2, _3…).
 The Reels have no sound: add a calm trending track inside Instagram before posting.
@@ -7,9 +7,9 @@ The Reels have no sound: add a calm trending track inside Instagram before posti
 
 ## Profile
 
-**Username:** yourgermanysenior
-**Name:** Your Germany Senior | Master's in Germany
-**Picture:** profile_picture.png (blue, "YS")
+**Username:** studiport (fallbacks: studiport.de, studiport_germany)
+**Name:** Studiport | Master's in Germany
+**Picture:** profile_picture.png (blue, "s.")
 **Bio:**
 ```
 Engineer from India · 10th year in Germany 🇮🇳→🇩🇪
@@ -17,7 +17,7 @@ End-to-end Master's guidance
 Shortlist · APS · uni-assist · visa docs · arrival
 Book a call ↓
 ```
-**Link:** your Topmate page (topmate.io/yourgermanysenior) once it's live.
+**Link:** your Topmate page (topmate.io/studiport) once it's live.
 
 ---
 
@@ -26,7 +26,7 @@ Book a call ↓
 ```
 I came to Germany from India for my Master's in engineering. Nine years later, now in my 10th year here, I still remember how confusing the process was: APS, uni-assist, blocked account, visa appointment, Anmeldung… and nobody explaining it in plain words.
 
-This page is for engineering students in India planning a Master's in Germany. Honest, practical posts from someone who went through it.
+Studiport is for engineering students in India planning a Master's in Germany. Honest, practical posts from someone who went through it.
 
 Follow if that's you, and send it to a friend who's applying this year.
 
@@ -116,7 +116,7 @@ Save this for the day you land ✈️
 ```
 Now booking: guidance for engineering Master's in Germany, from shortlist to your first week here.
 
-Start with a 60-minute application review (₹4,000): your university shortlist, CV and motivation letter, plus a written list of what to fix and in which order.
+Start with a 60-minute application review (from ₹2,500): your university shortlist, CV and motivation letter, plus a written list of what to fix and in which order.
 
 Want help through the whole process? End-to-end support covers APS, applications, visa document preparation and arrival. DM me for package details.
 
