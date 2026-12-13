@@ -9,22 +9,22 @@ The Reels have no sound: add a calm trending track inside Instagram before posti
 
 **Username:** yourgermanysenior
 **Name:** Your Germany Senior | Master's in Germany
-**Picture:** profile_picture.png
+**Picture:** profile_picture.png (blue, "YS")
 **Bio:**
 ```
-Engineer from India, 8 yrs in Germany 🇮🇳→🇩🇪
-1:1 application reviews for engineering Master's
-APS · uni-assist · CV · first 90 days
-Not visa/legal advice
+Engineer from India · 10th year in Germany 🇮🇳→🇩🇪
+End-to-end Master's guidance
+Shortlist · APS · uni-assist · visa docs · arrival
+Book a call ↓
 ```
-**Link:** your WhatsApp Business link (wa.me/…) once you have the number.
+**Link:** your Topmate page (topmate.io/yourgermanysenior) once it's live.
 
 ---
 
 ## Post 1: Intro (post1_intro.png)
 
 ```
-I came to Germany from India for my Master's in engineering. Eight years later, I still remember how confusing the process was: APS, uni-assist, blocked account, visa appointment, Anmeldung… and nobody explaining it in plain words.
+I came to Germany from India for my Master's in engineering. Nine years later, now in my 10th year here, I still remember how confusing the process was: APS, uni-assist, blocked account, visa appointment, Anmeldung… and nobody explaining it in plain words.
 
 This page is for engineering students in India planning a Master's in Germany. Honest, practical posts from someone who went through it.
 
@@ -114,11 +114,11 @@ Save this for the day you land ✈️
 ## Post 6: The offer (post6_offer.png)
 
 ```
-Now open: 1:1 application reviews for engineering Master's in Germany.
+Now booking: guidance for engineering Master's in Germany, from shortlist to your first week here.
 
-60 minutes on video. We go through your university shortlist, CV and motivation letter, and you get a written list of what to fix and in which order.
+Start with a 60-minute application review (₹4,000): your university shortlist, CV and motivation letter, plus a written list of what to fix and in which order.
 
-₹4,000 per call. The first 5 pilot calls are ₹2,000 in exchange for honest feedback.
+Want help through the whole process? End-to-end support covers APS, applications, visa document preparation and arrival. DM me for package details.
 
 This is guidance from someone who has done it, not visa or legal advice.
 
