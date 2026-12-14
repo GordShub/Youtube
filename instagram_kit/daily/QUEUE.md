@@ -1,7 +1,5 @@
 # Daily Reel queue (auto-published 20:07 IST / 15:37 Berlin)
 
-Teaser style: the what, never the full how. The how is what clients pay for.
-
 ## 2026-12-14: day01.mp4: Why Germany for an engineering Master's?
 
 ```
@@ -20,10 +18,10 @@ General guidance, not legal or immigration advice.
 #studyingermany #mastersingermany #engineering #indianstudents #studiport
 ```
 
-## 2026-12-15: day02.mp4: The semester contribution, explained
+## 2026-12-15: day02.mp4: Free tuition in Germany? Not quite.
 
 ```
-The semester contribution, explained
+Free tuition in Germany? Not quite.
 
 1. Not tuition
 2. Usually a few hundred euros
@@ -38,10 +36,10 @@ General guidance, not legal or immigration advice.
 #semesterbeitrag #studyingermany #mastersingermany #studentbudget #studiport
 ```
 
-## 2026-12-16: day03.mp4: University or Hochschule?
+## 2026-12-16: day03.mp4: University or Hochschule: which fits you?
 
 ```
-University or Hochschule?
+University or Hochschule: which fits you?
 
 U. Universität / TU
 H. Hochschule (University of Applied Sciences)
@@ -56,10 +54,10 @@ General guidance, not legal or immigration advice.
 #hochschule #tu9 #mastersingermany #studyingermany #studiport
 ```
 
-## 2026-12-17: day04.mp4: What is TU9?
+## 2026-12-17: day04.mp4: TU9 or nothing? Think again.
 
 ```
-What is TU9?
+TU9 or nothing? Think again.
 
 9. Nine leading technical universities
 !. Very competitive
@@ -74,10 +72,10 @@ General guidance, not legal or immigration advice.
 #tu9 #rwth #tum #mastersingermany #studiport
 ```
 
-## 2026-12-18: day05.mp4: How German grades work
+## 2026-12-18: day05.mp4: What is your CGPA in German grades?
 
 ```
-How German grades work
+What is your CGPA in German grades?
 
 1. 1.0 to 4.0
 2. Your CGPA gets converted
@@ -92,10 +90,10 @@ General guidance, not legal or immigration advice.
 #germangrades #bavarianformula #mastersingermany #studyingermany #studiport
 ```
 
-## 2026-12-19: day06.mp4: Do you need German for an English Master's?
+## 2026-12-19: day06.mp4: English Master's. Do you still need German?
 
 ```
-Do you need German for an English Master's?
+English Master's. Do you still need German?
 
 1. Lectures in English
 2. Daily life is in German
@@ -110,10 +108,10 @@ General guidance, not legal or immigration advice.
 #learngerman #deutsch #studyingermany #indianstudentsingermany #studiport
 ```
 
-## 2026-12-20: day07.mp4: IELTS or TOEFL for Germany?
+## 2026-12-20: day07.mp4: IELTS or TOEFL: which one for Germany?
 
 ```
-IELTS or TOEFL for Germany?
+IELTS or TOEFL: which one for Germany?
 
 1. Most programmes ask for one
 2. Minimum scores differ
@@ -128,10 +126,10 @@ General guidance, not legal or immigration advice.
 #ielts #toefl #mastersingermany #studyingermany #studiport
 ```
 
-## 2026-12-21: day08.mp4: Do German universities need the GRE?
+## 2026-12-21: day08.mp4: Don't pay for the GRE before you read this
 
 ```
-Do German universities need the GRE?
+Don't pay for the GRE before you read this
 
 1. Most programmes don't
 2. A few ask or recommend it
@@ -398,10 +396,10 @@ General guidance, not legal or immigration advice.
 #germanstudentvisa #studyingermany #mastersingermany #indianstudents #studiport
 ```
 
-## 2027-01-05: day23.mp4: Choosing your city in Germany
+## 2027-01-05: day23.mp4: Munich or Magdeburg? Your city changes everything
 
 ```
-Choosing your city in Germany
+Munich or Magdeburg? Your city changes everything
 
 1. Rent differs a lot
 2. Jobs near your field
@@ -416,10 +414,10 @@ General guidance, not legal or immigration advice.
 #studyingermany #lifeingermany #indianstudentsingermany #studiport
 ```
 
-## 2027-01-06: day24.mp4: Opening a bank account in Germany
+## 2027-01-06: day24.mp4: Your first German bank account
 
 ```
-Opening a bank account in Germany
+Your first German bank account
 
 1. Often needs your Anmeldung
 2. Online banks are popular
@@ -434,10 +432,10 @@ General guidance, not legal or immigration advice.
 #lifeingermany #bankingermany #indianstudentsingermany #studiport
 ```
 
-## 2027-01-07: day25.mp4: Learning German: the realistic path
+## 2027-01-07: day25.mp4: How much German do you really need?
 
 ```
-Learning German: the realistic path
+How much German do you really need?
 
 1. A1 before you fly
 2. A2–B1 in year one
@@ -452,10 +450,10 @@ General guidance, not legal or immigration advice.
 #learngerman #deutschlernen #studyingermany #indianstudents #studiport
 ```
 
-## 2027-01-08: day26.mp4: German work culture
+## 2027-01-08: day26.mp4: What surprises Indians at German workplaces
 
 ```
-German work culture
+What surprises Indians at German workplaces
 
 1. Punctuality is respect
 2. Direct feedback
@@ -470,10 +468,10 @@ General guidance, not legal or immigration advice.
 #workingermany #germanculture #jobsingermany #indiansingermany #studiport
 ```
 
-## 2027-01-09: day27.mp4: Your tax ID comes by post
+## 2027-01-09: day27.mp4: The German letter you must never lose
 
 ```
-Your tax ID comes by post
+The German letter you must never lose
 
 1. Sent after Anmeldung
 2. Employers need it
@@ -488,10 +486,10 @@ General guidance, not legal or immigration advice.
 #lifeingermany #steuerid #studentjobs #indianstudentsingermany #studiport
 ```
 
-## 2027-01-10: day28.mp4: The radio licence fee letter
+## 2027-01-10: day28.mp4: Got this letter in Germany? It's not a scam.
 
 ```
-The radio licence fee letter
+Got this letter in Germany? It's not a scam.
 
 1. Per flat, not per person
 2. It's an official fee
@@ -506,10 +504,10 @@ General guidance, not legal or immigration advice.
 #rundfunkbeitrag #lifeingermany #studentlife #indianstudentsingermany #studiport
 ```
 
-## 2027-01-11: day29.mp4: Sundays in Germany
+## 2027-01-11: day29.mp4: Germany closes on Sundays. Seriously.
 
 ```
-Sundays in Germany
+Germany closes on Sundays. Seriously.
 
 1. Most shops are closed
 2. Stations and petrol shops open
