@@ -5,9 +5,9 @@
 ```
 Why Germany for an engineering Master's?
 
-1. Low or no tuition
-2. Strong engineering industry
-3. You can stay to find work
+• Low or no tuition
+• Strong engineering industry
+• You can stay to find work
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -23,9 +23,9 @@ General guidance, not legal or immigration advice.
 ```
 Free tuition in Germany? Not quite.
 
-1. Not tuition
-2. Usually a few hundred euros
-3. Often includes transport
+• Not tuition
+• Usually a few hundred euros
+• Often includes transport
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -41,9 +41,9 @@ General guidance, not legal or immigration advice.
 ```
 University or Hochschule: which fits you?
 
-U. Universität / TU
-H. Hochschule (University of Applied Sciences)
-!. Both give a real Master's
+• Universität / TU
+• Hochschule (University of Applied Sciences)
+• Both give a real Master's
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -59,9 +59,9 @@ General guidance, not legal or immigration advice.
 ```
 TU9 or nothing? Think again.
 
-9. Nine leading technical universities
-!. Very competitive
-+. Not your only option
+• Nine leading technical universities
+• Very competitive
+• Not your only option
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -77,9 +77,9 @@ General guidance, not legal or immigration advice.
 ```
 What is your CGPA in German grades?
 
-1. 1.0 to 4.0
-2. Your CGPA gets converted
-3. Check the minimum
+• 1.0 to 4.0
+• Your CGPA gets converted
+• Check the minimum
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -95,9 +95,9 @@ General guidance, not legal or immigration advice.
 ```
 English Master's. Do you still need German?
 
-1. Lectures in English
-2. Daily life is in German
-3. Aim for A2–B1
+• Lectures in English
+• Daily life is in German
+• Aim for A2–B1
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -113,9 +113,9 @@ General guidance, not legal or immigration advice.
 ```
 IELTS or TOEFL: which one for Germany?
 
-1. Most programmes ask for one
-2. Minimum scores differ
-3. Book early
+• Most programmes ask for one
+• Minimum scores differ
+• Book early
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -131,9 +131,9 @@ General guidance, not legal or immigration advice.
 ```
 Don't pay for the GRE before you read this
 
-1. Most programmes don't
-2. A few ask or recommend it
-3. Read the requirements
+• Most programmes don't
+• A few ask or recommend it
+• Read the requirements
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -144,14 +144,14 @@ General guidance, not legal or immigration advice.
 #gre #mastersingermany #studyingermany #indianstudents #studiport
 ```
 
-## 2026-12-22: day09.mp4: How to read a programme page
+## 2026-12-22: day09.mp4: Read a programme page in 2 minutes
 
 ```
-How to read a programme page
+Read a programme page in 2 minutes
 
-1. Language and test scores
-2. Required background
-3. Deadline and portal
+• Language and test scores
+• Required background
+• Deadline and portal
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -162,14 +162,14 @@ General guidance, not legal or immigration advice.
 #mastersingermany #studyingermany #uniassist #applicationtips #studiport
 ```
 
-## 2026-12-23: day10.mp4: What are ECTS credits?
+## 2026-12-23: day10.mp4: ECTS explained in 20 seconds
 
 ```
-What are ECTS credits?
+ECTS explained in 20 seconds
 
-1. How study load is counted
-2. Master's: 90 or 120 ECTS
-3. Your bachelor's gets compared
+• How study load is counted
+• Master's: 90 or 120 ECTS
+• Your bachelor's gets compared
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -180,14 +180,14 @@ General guidance, not legal or immigration advice.
 #ects #mastersingermany #studyingermany #indianstudents #studiport
 ```
 
-## 2026-12-24: day11.mp4: Letters of recommendation
+## 2026-12-24: day11.mp4: Get a strong recommendation letter
 
 ```
-Letters of recommendation
+Get a strong recommendation letter
 
-1. Usually 1–2 letters
-2. Ask early
-3. Specific beats generic
+• Usually 1–2 letters
+• Ask early
+• Specific beats generic
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -198,14 +198,14 @@ General guidance, not legal or immigration advice.
 #lor #recommendationletter #mastersingermany #studyingermany #studiport
 ```
 
-## 2026-12-25: day12.mp4: Student housing in Germany
+## 2026-12-25: day12.mp4: Find housing before your visa
 
 ```
-Student housing in Germany
+Find housing before your visa
 
-1. Studierendenwerk dorms
-2. Shared flats (WG)
-3. Start before your visa
+• Studierendenwerk dorms
+• Shared flats (WG)
+• Start before your visa
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -216,14 +216,14 @@ General guidance, not legal or immigration advice.
 #studentaccommodation #wggesucht #studyingermany #indianstudentsingermany #studiport
 ```
 
-## 2026-12-26: day13.mp4: Housing scams: how to spot them
+## 2026-12-26: day13.mp4: Spot a German housing scam fast
 
 ```
-Housing scams: how to spot them
+Spot a German housing scam fast
 
-!. Never pay before a contract
-!. Too cheap is a warning
-!. Owner 'abroad', keys by post
+• Never pay before a contract
+• Too cheap is a warning
+• Owner 'abroad', keys by post
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -234,14 +234,14 @@ General guidance, not legal or immigration advice.
 #scamalert #studyingermany #housing #indianstudentsingermany #studiport
 ```
 
-## 2026-12-27: day14.mp4: Health insurance as a student
+## 2026-12-27: day14.mp4: Health insurance: sort it before you fly
 
 ```
-Health insurance as a student
+Health insurance: sort it before you fly
 
-1. Required for enrolment
-2. Public is the usual choice
-3. Sort it before you arrive
+• Required for enrolment
+• Public is the usual choice
+• Sort it before you arrive
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -252,14 +252,14 @@ General guidance, not legal or immigration advice.
 #healthinsurance #krankenversicherung #studyingermany #studiport
 ```
 
-## 2026-12-28: day15.mp4: Working as a student in Germany
+## 2026-12-28: day15.mp4: How much can students work in Germany?
 
 ```
-Working as a student in Germany
+How much can students work in Germany?
 
-1. 140 full or 280 half days a year
-2. About 20 hours a week in semester
-3. Rules change
+• 140 full or 280 half days a year
+• About 20 hours a week in semester
+• Rules change
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -275,9 +275,9 @@ General guidance, not legal or immigration advice.
 ```
 What is a HiWi job?
 
-1. Student assistant
-2. Flexible hours
-3. Great for your CV
+• Student assistant
+• Flexible hours
+• Great for your CV
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -293,9 +293,9 @@ General guidance, not legal or immigration advice.
 ```
 After your Master's: staying to work
 
-1. Up to 18 months to find a job
-2. Start during your studies
-3. Check current rules
+• Up to 18 months to find a job
+• Start during your studies
+• Check current rules
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -311,9 +311,9 @@ General guidance, not legal or immigration advice.
 ```
 Monthly costs as a student
 
-1. Rent is the biggest part
-2. Insurance, food, phone
-3. The blocked account helps
+• Rent is the biggest part
+• Insurance, food, phone
+• The blocked account helps
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -329,9 +329,9 @@ General guidance, not legal or immigration advice.
 ```
 Packing for Germany from India
 
-1. All original documents
-2. Type F plug adapters
-3. Buy the winter jacket here
+• All original documents
+• Type F plug adapters
+• Buy the winter jacket here
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -347,9 +347,9 @@ General guidance, not legal or immigration advice.
 ```
 Anmeldung: register within 2 weeks
 
-1. Required after moving in
-2. Bring your landlord's form
-3. Book the appointment early
+• Required after moving in
+• Bring your landlord's form
+• Book the appointment early
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -365,9 +365,9 @@ General guidance, not legal or immigration advice.
 ```
 Werkstudent or internship?
 
-W. Werkstudent
-I. Internship (Praktikum)
-!. Both boost your job search
+• Werkstudent
+• Internship (Praktikum)
+• Both boost your job search
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -383,9 +383,9 @@ General guidance, not legal or immigration advice.
 ```
 Book your visa appointment early
 
-1. Slots can be scarce
-2. Admission letter first
-3. Check the official site
+• Slots can be scarce
+• Admission letter first
+• Check the official site
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -401,9 +401,9 @@ General guidance, not legal or immigration advice.
 ```
 Munich or Magdeburg? Your city changes everything
 
-1. Rent differs a lot
-2. Jobs near your field
-3. Size of the Indian community
+• Rent differs a lot
+• Jobs near your field
+• Size of the Indian community
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -419,9 +419,9 @@ General guidance, not legal or immigration advice.
 ```
 Your first German bank account
 
-1. Often needs your Anmeldung
-2. Online banks are popular
-3. Your blocked account pays into it
+• Often needs your Anmeldung
+• Online banks are popular
+• Your blocked account pays into it
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -437,9 +437,9 @@ General guidance, not legal or immigration advice.
 ```
 How much German do you really need?
 
-1. A1 before you fly
-2. A2–B1 in year one
-3. B2 opens more jobs
+• A1 before you fly
+• A2–B1 in year one
+• B2 opens more jobs
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -455,9 +455,9 @@ General guidance, not legal or immigration advice.
 ```
 What surprises Indians at German workplaces
 
-1. Punctuality is respect
-2. Direct feedback
-3. Feierabend is real
+• Punctuality is respect
+• Direct feedback
+• Feierabend is real
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -473,9 +473,9 @@ General guidance, not legal or immigration advice.
 ```
 The German letter you must never lose
 
-1. Sent after Anmeldung
-2. Employers need it
-3. Keep it forever
+• Sent after Anmeldung
+• Employers need it
+• Keep it forever
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -491,9 +491,9 @@ General guidance, not legal or immigration advice.
 ```
 Got this letter in Germany? It's not a scam.
 
-1. Per flat, not per person
-2. It's an official fee
-3. Don't ignore the letter
+• Per flat, not per person
+• It's an official fee
+• Don't ignore the letter
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -509,9 +509,9 @@ General guidance, not legal or immigration advice.
 ```
 Germany closes on Sundays. Seriously.
 
-1. Most shops are closed
-2. Stations and petrol shops open
-3. Quiet time is a thing
+• Most shops are closed
+• Stations and petrol shops open
+• Quiet time is a thing
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -522,14 +522,14 @@ General guidance, not legal or immigration advice.
 #lifeingermany #germanculture #studentlifegermany #studiport
 ```
 
-## 2027-01-12: day30.mp4: Pfand: money in your bottles
+## 2027-01-12: day30.mp4: Free money in your bottles
 
 ```
-Pfand: money in your bottles
+Free money in your bottles
 
-1. You pay a deposit
-2. Return at any supermarket
-3. Students save a lot
+• You pay a deposit
+• Return at any supermarket
+• Students save a lot
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -540,14 +540,14 @@ General guidance, not legal or immigration advice.
 #pfand #lifeingermany #studentlifegermany #indianstudentsingermany #studiport
 ```
 
-## 2027-01-13: day31.mp4: Exams at German universities
+## 2027-01-13: day31.mp4: Exams in Germany work differently
 
 ```
-Exams at German universities
+Exams in Germany work differently
 
-1. You register separately
-2. Attempts are limited
-3. Self-study is expected
+• You register separately
+• Attempts are limited
+• Self-study is expected
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -558,14 +558,14 @@ General guidance, not legal or immigration advice.
 #mastersingermany #studyingermany #examlife #indianstudentsingermany #studiport
 ```
 
-## 2027-01-14: day32.mp4: Why applications get rejected
+## 2027-01-14: day32.mp4: 3 reasons applications get rejected
 
 ```
-Why applications get rejected
+3 reasons applications get rejected
 
-1. Background mismatch
-2. Missing documents
-3. Missed deadlines
+• Background mismatch
+• Missing documents
+• Missed deadlines
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -576,14 +576,14 @@ General guidance, not legal or immigration advice.
 #mastersingermany #studyingermany #admission #indianstudents #studiport
 ```
 
-## 2027-01-15: day33.mp4: How many universities to apply to
+## 2027-01-15: day33.mp4: Apply to how many universities?
 
 ```
-How many universities to apply to
+Apply to how many universities?
 
-1. Ambitious picks
-2. Good matches
-3. Safe options
+• Ambitious picks
+• Good matches
+• Safe options
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -594,14 +594,14 @@ General guidance, not legal or immigration advice.
 #mastersingermany #studyingermany #universityshortlist #indianstudents #studiport
 ```
 
-## 2027-01-16: day34.mp4: Master's thesis in industry
+## 2027-01-16: day34.mp4: Your thesis can get you a job
 
 ```
-Master's thesis in industry
+Your thesis can get you a job
 
-1. Many engineers do it
-2. Apply months ahead
-3. Can lead to a job offer
+• Many engineers do it
+• Apply months ahead
+• Can lead to a job offer
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -612,14 +612,14 @@ General guidance, not legal or immigration advice.
 #masterthesis #jobsingermany #engineeringjobs #mastersingermany #studiport
 ```
 
-## 2027-01-17: day35.mp4: LinkedIn in Germany
+## 2027-01-17: day35.mp4: Recruiters in Germany use LinkedIn
 
 ```
-LinkedIn in Germany
+Recruiters in Germany use LinkedIn
 
-1. English profile works
-2. Connect with alumni
-3. Show projects, not adjectives
+• English profile works
+• Connect with alumni
+• Show projects, not adjectives
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -635,9 +635,9 @@ General guidance, not legal or immigration advice.
 ```
 Your first German winter
 
-1. Dark by late afternoon
-2. Vitamin D matters
-3. Stay social
+• Dark by late afternoon
+• Vitamin D matters
+• Stay social
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -653,9 +653,9 @@ General guidance, not legal or immigration advice.
 ```
 Indian groceries in Germany
 
-1. Asian and Indian stores
-2. Online shops deliver
-3. Don't overpack food
+• Asian and Indian stores
+• Online shops deliver
+• Don't overpack food
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -671,9 +671,9 @@ General guidance, not legal or immigration advice.
 ```
 Public transport in Germany
 
-1. Semester ticket often included
-2. Nationwide monthly ticket
-3. Bikes are everywhere
+• Semester ticket often included
+• Nationwide monthly ticket
+• Bikes are everywhere
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -689,9 +689,9 @@ General guidance, not legal or immigration advice.
 ```
 Mini-jobs explained
 
-1. A monthly earnings cap
-2. Easy to start
-3. Student work limits still apply
+• A monthly earnings cap
+• Easy to start
+• Student work limits still apply
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -707,9 +707,9 @@ General guidance, not legal or immigration advice.
 ```
 Applying for jobs in Germany
 
-1. Tailored CV for each job
-2. Cover letter still matters
-3. Expect a slow process
+• Tailored CV for each job
+• Cover letter still matters
+• Expect a slow process
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -725,9 +725,9 @@ General guidance, not legal or immigration advice.
 ```
 The EU Blue Card
 
-1. For qualified jobs
-2. Salary threshold applies
-3. Official sources only
+• For qualified jobs
+• Salary threshold applies
+• Official sources only
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
@@ -743,9 +743,9 @@ General guidance, not legal or immigration advice.
 ```
 Homesickness is normal
 
-1. Months 2–4 are hardest
-2. Build a routine
-3. Call home, then go out
+• Months 2–4 are hardest
+• Build a routine
+• Call home, then go out
 
 That's the overview. The exact steps depend on your degree, scores and budget.
 📩 DM "GERMANY" and tell me your profile, or book a review: link in bio.
