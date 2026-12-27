@@ -252,10 +252,10 @@ General guidance, not legal or immigration advice.
 #healthinsurance #krankenversicherung #studyingermany #studiport
 ```
 
-## 2026-12-28: day15.mp4: How much can students work in Germany?
+## 2026-12-28: day15.mp4: 20 hours a week: the student work rule
 
 ```
-How much can students work in Germany?
+20 hours a week: the student work rule
 
 • 140 full or 280 half days a year
 • About 20 hours a week in semester
@@ -270,10 +270,10 @@ General guidance, not legal or immigration advice.
 #werkstudent #studentjob #studyingermany #indianstudentsingermany #studiport
 ```
 
-## 2026-12-29: day16.mp4: What is a HiWi job?
+## 2026-12-29: day16.mp4: HiWi jobs explained in 15 seconds
 
 ```
-What is a HiWi job?
+HiWi jobs explained in 15 seconds
 
 • Student assistant
 • Flexible hours
@@ -288,10 +288,10 @@ General guidance, not legal or immigration advice.
 #hiwi #studentjob #studyingermany #mastersingermany #studiport
 ```
 
-## 2026-12-30: day17.mp4: After your Master's: staying to work
+## 2026-12-30: day17.mp4: 18 months to find a job after your Master's
 
 ```
-After your Master's: staying to work
+18 months to find a job after your Master's
 
 • Up to 18 months to find a job
 • Start during your studies
@@ -306,10 +306,10 @@ General guidance, not legal or immigration advice.
 #jobsingermany #mastersingermany #studyingermany #indianstudents #studiport
 ```
 
-## 2026-12-31: day18.mp4: Monthly costs as a student
+## 2026-12-31: day18.mp4: What a month in Germany really costs
 
 ```
-Monthly costs as a student
+What a month in Germany really costs
 
 • Rent is the biggest part
 • Insurance, food, phone
@@ -324,10 +324,10 @@ General guidance, not legal or immigration advice.
 #studentbudget #costofliving #studyingermany #indianstudentsingermany #studiport
 ```
 
-## 2027-01-01: day19.mp4: Packing for Germany from India
+## 2027-01-01: day19.mp4: Packing for Germany? 3 things that matter
 
 ```
-Packing for Germany from India
+Packing for Germany? 3 things that matter
 
 • All original documents
 • Type F plug adapters
@@ -342,10 +342,10 @@ General guidance, not legal or immigration advice.
 #packinglist #studyingermany #indianstudentsingermany #movingtogermany #studiport
 ```
 
-## 2027-01-02: day20.mp4: Anmeldung: register within 2 weeks
+## 2027-01-02: day20.mp4: The 14-day rule every newcomer must know
 
 ```
-Anmeldung: register within 2 weeks
+The 14-day rule every newcomer must know
 
 • Required after moving in
 • Bring your landlord's form
@@ -360,10 +360,10 @@ General guidance, not legal or immigration advice.
 #anmeldung #buergeramt #lifeingermany #studyingermany #studiport
 ```
 
-## 2027-01-03: day21.mp4: Werkstudent or internship?
+## 2027-01-03: day21.mp4: Werkstudent or internship? Pick the right one
 
 ```
-Werkstudent or internship?
+Werkstudent or internship? Pick the right one
 
 • Werkstudent
 • Internship (Praktikum)
@@ -630,10 +630,10 @@ General guidance, not legal or immigration advice.
 #linkedin #jobsingermany #careeradvice #indiansingermany #studiport
 ```
 
-## 2027-01-18: day36.mp4: Your first German winter
+## 2027-01-18: day36.mp4: Dark at 4:30 pm: your first German winter
 
 ```
-Your first German winter
+Dark at 4:30 pm: your first German winter
 
 • Dark by late afternoon
 • Vitamin D matters
@@ -648,10 +648,10 @@ General guidance, not legal or immigration advice.
 #winteringermany #lifeingermany #studentlife #indianstudentsingermany #studiport
 ```
 
-## 2027-01-19: day37.mp4: Indian groceries in Germany
+## 2027-01-19: day37.mp4: Yes, you'll find Indian groceries in Germany
 
 ```
-Indian groceries in Germany
+Yes, you'll find Indian groceries in Germany
 
 • Asian and Indian stores
 • Online shops deliver
@@ -666,10 +666,10 @@ General guidance, not legal or immigration advice.
 #indianfood #lifeingermany #indianstudentsingermany #studiport
 ```
 
-## 2027-01-20: day38.mp4: Public transport in Germany
+## 2027-01-20: day38.mp4: One ticket for local trains all over Germany
 
 ```
-Public transport in Germany
+One ticket for local trains all over Germany
 
 • Semester ticket often included
 • Nationwide monthly ticket
@@ -684,10 +684,10 @@ General guidance, not legal or immigration advice.
 #deutschlandticket #lifeingermany #studentlife #indianstudentsingermany #studiport
 ```
 
-## 2027-01-21: day39.mp4: Mini-jobs explained
+## 2027-01-21: day39.mp4: Mini-jobs explained in 20 seconds
 
 ```
-Mini-jobs explained
+Mini-jobs explained in 20 seconds
 
 • A monthly earnings cap
 • Easy to start
@@ -702,10 +702,10 @@ General guidance, not legal or immigration advice.
 #minijob #studentjobs #workingermany #indianstudentsingermany #studiport
 ```
 
-## 2027-01-22: day40.mp4: Applying for jobs in Germany
+## 2027-01-22: day40.mp4: Applying for jobs? 3 German rules
 
 ```
-Applying for jobs in Germany
+Applying for jobs? 3 German rules
 
 • Tailored CV for each job
 • Cover letter still matters
@@ -720,10 +720,10 @@ General guidance, not legal or immigration advice.
 #jobsingermany #germancv #careeradvice #indiansingermany #studiport
 ```
 
-## 2027-01-23: day41.mp4: The EU Blue Card
+## 2027-01-23: day41.mp4: EU Blue Card explained in 20 seconds
 
 ```
-The EU Blue Card
+EU Blue Card explained in 20 seconds
 
 • For qualified jobs
 • Salary threshold applies
@@ -738,10 +738,10 @@ General guidance, not legal or immigration advice.
 #eubluecard #workingermany #jobsingermany #indiansingermany #studiport
 ```
 
-## 2027-01-24: day42.mp4: Homesickness is normal
+## 2027-01-24: day42.mp4: Months 2–4 in Germany are the hardest
 
 ```
-Homesickness is normal
+Months 2–4 in Germany are the hardest
 
 • Months 2–4 are hardest
 • Build a routine
